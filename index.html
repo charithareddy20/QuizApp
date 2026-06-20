@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tech Quiz Challenge</title>
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-wrapper">
+
+        <div class="question-box">
+            <h2 id="question">Loading Question...</h2>
+        </div>
+
+        <div class="options" id="options">
+        </div>
+
+        <div class="bottom-section">
+
+            <p id="questionCount">
+                Question 1 / 10
+            </p>
+
+            <button id="nextBtn">
+                Next →
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="result-container hidden" id="resultContainer">
+
+        <h1>🎉 Quiz Completed</h1>
+
+        <h2 id="scoreText"></h2>
+
+        <button class="restart-btn"
+                onclick="location.reload()">
+            Play Again
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
